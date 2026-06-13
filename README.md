@@ -25,7 +25,7 @@ Aquí hay algunas de las soluciones que he diseñado y mantengo activamente:
 
 *   **[Reparte Justo](https://github.com/caesarals-bot/reparte-justo):** Aplicación web automatizada orientada al sector gastronómico para la gestión eficiente y distribución transparente de propinas entre el personal.
 *   **[Temp Monitor](https://github.com/caesarals-bot/temp-monitor):** Plataforma de monitoreo técnico especializada para operaciones gastronómicas, asegurando control y seguimiento de estándares HACCP.
-*   **[Vetbio Core](https://github.com/caesarals-bot/vetbio-core):** Propuesta técnica de sistema de gestión veterinaria moderna construida sobre un stack de alto rendimiento.
+  
 
 ---
 
